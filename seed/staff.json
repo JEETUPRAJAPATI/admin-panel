@@ -1,0 +1,83 @@
+[
+  {
+    "id": "staff-001",
+    "firstName": "Admin",
+    "lastName": "User",
+    "email": "admin@realestate.com",
+    "phone": "+1-555-0000",
+    "role": "admin",
+    "permissions": [
+      "create_property", "update_property", "delete_property", "view_property",
+      "create_tenant", "update_tenant", "delete_tenant", "view_tenant",
+      "create_owner", "update_owner", "delete_owner", "view_owner",
+      "schedule_visit", "manage_payments", "view_reports", "manage_staff"
+    ],
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+    "isActive": true,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-11-24T12:00:00Z"
+  },
+  {
+    "id": "staff-002",
+    "firstName": "Lisa",
+    "lastName": "Anderson",
+    "email": "lisa.anderson@realestate.com",
+    "phone": "+1-555-1001",
+    "role": "manager",
+    "permissions": [
+      "create_property", "update_property", "view_property",
+      "create_tenant", "update_tenant", "view_tenant",
+      "create_owner", "update_owner", "view_owner",
+      "schedule_visit", "manage_payments", "view_reports"
+    ],
+    "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b47c?w=150",
+    "isActive": true,
+    "createdAt": "2024-01-15T09:00:00Z",
+    "updatedAt": "2024-11-20T10:30:00Z"
+  },
+  {
+    "id": "staff-003",
+    "firstName": "Tom",
+    "lastName": "Wilson",
+    "email": "tom.wilson@realestate.com",
+    "phone": "+1-555-1002",
+    "role": "agent",
+    "permissions": [
+      "view_property", "view_tenant", "view_owner", "schedule_visit"
+    ],
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+    "isActive": true,
+    "createdAt": "2024-02-01T10:15:00Z",
+    "updatedAt": "2024-11-19T14:45:00Z"
+  },
+  {
+    "id": "staff-004",
+    "firstName": "Rachel",
+    "lastName": "Green",
+    "email": "rachel.green@realestate.com",
+    "phone": "+1-555-1003",
+    "role": "accountant",
+    "permissions": [
+      "view_property", "view_tenant", "view_owner", "manage_payments", "view_reports"
+    ],
+    "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+    "isActive": true,
+    "createdAt": "2024-02-15T11:00:00Z",
+    "updatedAt": "2024-11-18T16:20:00Z"
+  },
+  {
+    "id": "staff-005",
+    "firstName": "Mike",
+    "lastName": "Taylor",
+    "email": "mike.taylor@realestate.com",
+    "phone": "+1-555-1004",
+    "role": "maintenance",
+    "permissions": [
+      "view_property", "view_tenant"
+    ],
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+    "isActive": true,
+    "createdAt": "2024-03-01T08:30:00Z",
+    "updatedAt": "2024-11-17T13:15:00Z"
+  }
+]

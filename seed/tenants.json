@@ -1,0 +1,124 @@
+[
+  {
+    "id": "tenant-001",
+    "firstName": "Alex",
+    "lastName": "Rodriguez",
+    "email": "alex.rodriguez@email.com",
+    "phone": "+1-555-1234",
+    "currentAddress": {
+      "street": "456 Oak Avenue",
+      "city": "Westchester",
+      "state": "NY",
+      "zipCode": "10601",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Maria Rodriguez",
+      "phone": "+1-555-1235",
+      "relationship": "Sister"
+    },
+    "employmentInfo": {
+      "employer": "Tech Solutions Inc.",
+      "position": "Software Engineer",
+      "monthlyIncome": 8500,
+      "employmentStartDate": "2022-03-01"
+    },
+    "propertyId": "prop-002",
+    "leaseStartDate": "2024-09-01T00:00:00Z",
+    "leaseEndDate": "2025-08-31T23:59:59Z",
+    "monthlyRent": 3200,
+    "depositAmount": 6400,
+    "createdAt": "2024-08-15T10:00:00Z",
+    "updatedAt": "2024-11-18T16:45:00Z",
+    "notes": "Excellent tenant, always pays on time. Has one small dog (approved)."
+  },
+  {
+    "id": "tenant-002",
+    "firstName": "Jessica",
+    "lastName": "Brown",
+    "email": "jessica.brown@email.com",
+    "phone": "+1-555-5678",
+    "currentAddress": {
+      "street": "867 Heritage Row",
+      "city": "Upper East Side",
+      "state": "NY",
+      "zipCode": "10075",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Robert Brown",
+      "phone": "+1-555-5679",
+      "relationship": "Father"
+    },
+    "employmentInfo": {
+      "employer": "Art Gallery Manhattan",
+      "position": "Gallery Director",
+      "monthlyIncome": 12000,
+      "employmentStartDate": "2020-06-15"
+    },
+    "propertyId": "prop-006",
+    "leaseStartDate": "2024-01-01T00:00:00Z",
+    "leaseEndDate": "2025-12-31T23:59:59Z",
+    "monthlyRent": 5500,
+    "depositAmount": 11000,
+    "createdAt": "2023-11-20T14:30:00Z",
+    "updatedAt": "2024-11-17T11:55:00Z",
+    "notes": "Art professional, takes excellent care of historic property. Renewed lease early."
+  },
+  {
+    "id": "tenant-003",
+    "firstName": "Marcus",
+    "lastName": "Kim",
+    "email": "marcus.kim@email.com",
+    "phone": "+1-555-9012",
+    "currentAddress": {
+      "street": "789 Temporary Street",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11101",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Linda Kim",
+      "phone": "+1-555-9013",
+      "relationship": "Mother"
+    },
+    "employmentInfo": {
+      "employer": "Financial Services Corp",
+      "position": "Financial Analyst",
+      "monthlyIncome": 6800,
+      "employmentStartDate": "2023-01-15"
+    },
+    "createdAt": "2024-11-01T09:00:00Z",
+    "updatedAt": "2024-11-22T12:15:00Z",
+    "notes": "New tenant application under review. Excellent credit score and references."
+  },
+  {
+    "id": "tenant-004",
+    "firstName": "Samantha",
+    "lastName": "Davis",
+    "email": "samantha.davis@email.com",
+    "phone": "+1-555-3456",
+    "currentAddress": {
+      "street": "321 Current Street",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zipCode": "11201",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Thomas Davis",
+      "phone": "+1-555-3457",
+      "relationship": "Brother"
+    },
+    "employmentInfo": {
+      "employer": "Creative Agency NYC",
+      "position": "Art Director",
+      "monthlyIncome": 5200,
+      "employmentStartDate": "2021-09-01"
+    },
+    "createdAt": "2024-10-15T11:30:00Z",
+    "updatedAt": "2024-11-20T14:00:00Z",
+    "notes": "Looking for studio space in artistic area. Interested in prop-003."
+  }
+]

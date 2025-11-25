@@ -1,0 +1,102 @@
+[
+  {
+    "id": "owner-001",
+    "firstName": "John",
+    "lastName": "Morrison",
+    "email": "john.morrison@email.com",
+    "phone": "+1-555-0123",
+    "address": {
+      "street": "1234 Wealthy Street",
+      "city": "Manhattan",
+      "state": "NY",
+      "zipCode": "10022",
+      "country": "USA"
+    },
+    "dateOfBirth": "1978-05-15",
+    "nationalId": "SSN-123-45-6789",
+    "properties": ["prop-001", "prop-003"],
+    "createdAt": "2024-01-10T09:00:00Z",
+    "updatedAt": "2024-11-20T14:30:00Z",
+    "notes": "Preferred contact method is email. Very responsive and professional."
+  },
+  {
+    "id": "owner-002",
+    "firstName": "Sarah",
+    "lastName": "Williams",
+    "email": "sarah.williams@email.com",
+    "phone": "+1-555-0456",
+    "address": {
+      "street": "567 Elm Street",
+      "city": "White Plains",
+      "state": "NY",
+      "zipCode": "10601",
+      "country": "USA"
+    },
+    "dateOfBirth": "1985-11-22",
+    "nationalId": "SSN-987-65-4321",
+    "properties": ["prop-002"],
+    "createdAt": "2024-02-05T10:30:00Z",
+    "updatedAt": "2024-11-18T16:45:00Z",
+    "notes": "Local property owner, manages property herself. Prefers phone calls."
+  },
+  {
+    "id": "owner-003",
+    "firstName": "Michael",
+    "lastName": "Chen",
+    "email": "michael.chen@email.com",
+    "phone": "+1-555-0789",
+    "address": {
+      "street": "890 Investment Avenue",
+      "city": "Jersey City",
+      "state": "NJ",
+      "zipCode": "07302",
+      "country": "USA"
+    },
+    "dateOfBirth": "1972-08-08",
+    "nationalId": "SSN-456-78-9123",
+    "properties": ["prop-004"],
+    "createdAt": "2024-01-15T11:45:00Z",
+    "updatedAt": "2024-11-21T09:30:00Z",
+    "notes": "Real estate investor with multiple properties. Very detail-oriented."
+  },
+  {
+    "id": "owner-004",
+    "firstName": "Emily",
+    "lastName": "Johnson",
+    "email": "emily.johnson@email.com",
+    "phone": "+1-555-0321",
+    "address": {
+      "street": "246 Corporate Drive",
+      "city": "Manhattan",
+      "state": "NY",
+      "zipCode": "10016",
+      "country": "USA"
+    },
+    "dateOfBirth": "1980-03-12",
+    "nationalId": "SSN-654-32-1987",
+    "properties": ["prop-005"],
+    "createdAt": "2024-04-10T08:15:00Z",
+    "updatedAt": "2024-11-19T10:20:00Z",
+    "notes": "Commercial property owner. Business-focused, prefers formal communication."
+  },
+  {
+    "id": "owner-005",
+    "firstName": "David",
+    "lastName": "Thompson",
+    "email": "david.thompson@email.com",
+    "phone": "+1-555-0654",
+    "address": {
+      "street": "135 Park Avenue",
+      "city": "Upper East Side",
+      "state": "NY",
+      "zipCode": "10075",
+      "country": "USA"
+    },
+    "dateOfBirth": "1965-12-03",
+    "nationalId": "SSN-789-12-3456",
+    "properties": ["prop-006"],
+    "createdAt": "2024-02-25T12:00:00Z",
+    "updatedAt": "2024-11-17T11:55:00Z",
+    "notes": "Heritage property owner, particular about maintaining historical features."
+  }
+]

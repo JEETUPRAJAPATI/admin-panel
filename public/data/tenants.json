@@ -1,0 +1,53 @@
+[
+  {
+    "id": "1",
+    "firstName": "Demo",
+    "lastName": "Tenant", 
+    "email": "demo.tenant@example.com",
+    "phone": "+1-555-TNNT",
+    "currentAddress": "123 Demo Street, Downtown, Demo City",
+    "emergencyContact": {
+      "name": "Demo Emergency Contact",
+      "phone": "+1-555-EMRG",
+      "relationship": "Friend"
+    },
+    "propertyId": "2",
+    "leaseStart": "2024-01-01T10:00:00Z",
+    "leaseEnd": "2024-12-31T23:59:59Z", 
+    "rentAmount": 4500,
+    "depositAmount": 9000,
+    "paymentHistory": [
+      {
+        "date": "2024-01-01T10:00:00Z",
+        "amount": 4500,
+        "status": "paid"
+      },
+      {
+        "date": "2024-02-01T10:00:00Z", 
+        "amount": 4500,
+        "status": "paid"
+      },
+      {
+        "date": "2024-03-01T10:00:00Z",
+        "amount": 4500, 
+        "status": "pending"
+      }
+    ],
+    "notes": "🎪 Demo tenant data - excellent payment history"
+  },
+  {
+    "id": "2",
+    "firstName": "Test",
+    "lastName": "Resident",
+    "email": "test.resident@demo.com", 
+    "phone": "+1-555-TEST",
+    "currentAddress": "999 Demo Testing Lane, Demo City",
+    "emergencyContact": {
+      "name": "Test Emergency",
+      "phone": "+1-555-TEST-EM",
+      "relationship": "Family"
+    },
+    "propertyId": null,
+    "notes": "📝 Sample tenant profile for demonstration"
+  }
+]

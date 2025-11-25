@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "title": "🏢 Luxury Downtown Apartment (DEMO)",
+    "address": "123 Demo Street, Downtown, Demo City",
+    "price": 3200,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1200,
+    "type": "apartment",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800"
+    ],
+    "amenities": ["gym", "parking", "balcony", "elevator"],
+    "description": "🌟 Demo Property: Beautiful modern apartment with city views and premium amenities. This is sample data for demonstration purposes.",
+    "ownerId": "1",
+    "createdAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "2", 
+    "title": "🏡 Family House (DEMO)",
+    "address": "456 Demo Avenue, Demo Suburbs",
+    "price": 4500,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 2200,
+    "type": "house",
+    "status": "rented",
+    "images": [
+      "https://images.unsplash.com/photo-1572120360610-d971b9d7767c?w=800"
+    ],
+    "amenities": ["garden", "parking", "garage"],
+    "description": "🏠 Demo Family Home: Spacious house perfect for families. Demo data only.",
+    "ownerId": "1",
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "3",
+    "title": "🏬 Commercial Office Space (DEMO)", 
+    "address": "789 Demo Business District",
+    "price": 8000,
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "area": 1800,
+    "type": "commercial",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800"
+    ],
+    "amenities": ["elevator", "parking", "air_conditioning"],
+    "description": "💼 Demo Office: Modern office space in prime location. Sample data for testing.",
+    "ownerId": "2", 
+    "createdAt": "2024-03-01T10:00:00Z"
+  }
+]

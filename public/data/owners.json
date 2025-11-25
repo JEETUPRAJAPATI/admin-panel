@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1",
+    "firstName": "Demo",
+    "lastName": "Owner",
+    "email": "demo.owner@example.com",
+    "phone": "+1-555-DEMO",
+    "address": "456 Demo Oak Avenue, Demo Suburb, Demo City",
+    "properties": ["1", "2"],
+    "joinedDate": "2023-03-15T10:00:00Z",
+    "totalProperties": 8,
+    "totalRevenue": 24600,
+    "notes": "🎭 This is demo data for testing purposes"
+  },
+  {
+    "id": "2",
+    "firstName": "Sample",
+    "lastName": "Landlord", 
+    "email": "sample.landlord@demo.com",
+    "phone": "+1-555-SMPL",
+    "address": "789 Demo Pine Street, Demo City",
+    "properties": ["3"],
+    "joinedDate": "2023-06-20T10:00:00Z",
+    "totalProperties": 3,
+    "totalRevenue": 18000,
+    "notes": "📋 Demo owner account for commercial properties"
+  }
+]

@@ -1,0 +1,201 @@
+[
+  {
+    "id": "prop-001",
+    "title": "Luxury Downtown Apartment",
+    "description": "Beautiful 2-bedroom apartment in the heart of downtown with stunning city views. Features modern amenities, high-end finishes, and 24/7 concierge service.",
+    "type": "apartment",
+    "status": "available",
+    "price": 2500,
+    "currency": "USD",
+    "area": 1200,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "parkingSpaces": 1,
+    "address": {
+      "street": "123 Main Street, Apt 15A",
+      "city": "New York",
+      "state": "NY",
+      "zipCode": "10001",
+      "country": "USA"
+    },
+    "coordinates": {
+      "lat": 40.7589,
+      "lng": -73.9851
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800"
+    ],
+    "features": ["Air Conditioning", "Dishwasher", "Elevator", "Fitness Center", "Laundry", "Parking"],
+    "ownerId": "owner-001",
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-11-20T14:30:00Z",
+    "availableFrom": "2024-12-01T00:00:00Z"
+  },
+  {
+    "id": "prop-002",
+    "title": "Suburban Family House",
+    "description": "Spacious 4-bedroom family house with large backyard, perfect for families. Located in a quiet neighborhood with excellent schools nearby.",
+    "type": "house",
+    "status": "rented",
+    "price": 3200,
+    "currency": "USD",
+    "area": 2400,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "parkingSpaces": 2,
+    "address": {
+      "street": "456 Oak Avenue",
+      "city": "Westchester",
+      "state": "NY",
+      "zipCode": "10601",
+      "country": "USA"
+    },
+    "coordinates": {
+      "lat": 41.0534,
+      "lng": -73.7629
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800",
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800"
+    ],
+    "features": ["Garden", "Fireplace", "Garage", "Hardwood Floors", "Walk-in Closet", "Basement"],
+    "ownerId": "owner-002",
+    "tenantId": "tenant-001",
+    "createdAt": "2024-02-10T09:15:00Z",
+    "updatedAt": "2024-11-18T16:45:00Z",
+    "leaseEndDate": "2025-08-31T23:59:59Z"
+  },
+  {
+    "id": "prop-003",
+    "title": "Modern Studio Loft",
+    "description": "Trendy studio loft in artistic district with exposed brick walls and high ceilings. Perfect for young professionals.",
+    "type": "studio",
+    "status": "available",
+    "price": 1800,
+    "currency": "USD",
+    "area": 650,
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "parkingSpaces": 0,
+    "address": {
+      "street": "789 Brick Lane, Unit 3B",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zipCode": "11201",
+      "country": "USA"
+    },
+    "coordinates": {
+      "lat": 40.6892,
+      "lng": -73.9442
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800"
+    ],
+    "features": ["Exposed Brick", "High Ceilings", "Hardwood Floors", "Modern Kitchen", "Large Windows"],
+    "ownerId": "owner-001",
+    "createdAt": "2024-03-05T11:30:00Z",
+    "updatedAt": "2024-11-22T12:15:00Z",
+    "availableFrom": "2024-12-15T00:00:00Z"
+  },
+  {
+    "id": "prop-004",
+    "title": "Waterfront Condo",
+    "description": "Stunning waterfront condominium with panoramic views of the harbor. Premium building with resort-style amenities.",
+    "type": "condo",
+    "status": "maintenance",
+    "price": 4500,
+    "currency": "USD",
+    "area": 1800,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "parkingSpaces": 2,
+    "address": {
+      "street": "321 Harbor Drive, Unit 12F",
+      "city": "Jersey City",
+      "state": "NJ",
+      "zipCode": "07302",
+      "country": "USA"
+    },
+    "coordinates": {
+      "lat": 40.7178,
+      "lng": -74.0431
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800",
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800"
+    ],
+    "features": ["Water View", "Balcony", "Swimming Pool", "Gym", "Doorman", "Storage Unit"],
+    "ownerId": "owner-003",
+    "createdAt": "2024-01-20T14:45:00Z",
+    "updatedAt": "2024-11-21T09:30:00Z"
+  },
+  {
+    "id": "prop-005",
+    "title": "Commercial Office Space",
+    "description": "Modern office space in prime business district. Perfect for startups and growing businesses. Includes conference rooms and reception area.",
+    "type": "commercial",
+    "status": "available",
+    "price": 8000,
+    "currency": "USD",
+    "area": 3000,
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "parkingSpaces": 10,
+    "address": {
+      "street": "555 Business Plaza, Floor 8",
+      "city": "Manhattan",
+      "state": "NY",
+      "zipCode": "10016",
+      "country": "USA"
+    },
+    "coordinates": {
+      "lat": 40.7505,
+      "lng": -73.9934
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800",
+      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800"
+    ],
+    "features": ["Conference Rooms", "Reception Area", "Kitchen", "High-Speed Internet", "Security System", "Elevator Access"],
+    "ownerId": "owner-004",
+    "createdAt": "2024-04-12T08:00:00Z",
+    "updatedAt": "2024-11-19T10:20:00Z",
+    "availableFrom": "2025-01-01T00:00:00Z"
+  },
+  {
+    "id": "prop-006",
+    "title": "Historic Townhouse",
+    "description": "Beautifully restored Victorian townhouse with original features and modern updates. Located in prestigious neighborhood.",
+    "type": "townhouse",
+    "status": "rented",
+    "price": 5500,
+    "currency": "USD",
+    "area": 3200,
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "parkingSpaces": 1,
+    "address": {
+      "street": "867 Heritage Row",
+      "city": "Upper East Side",
+      "state": "NY",
+      "zipCode": "10075",
+      "country": "USA"
+    },
+    "coordinates": {
+      "lat": 40.7736,
+      "lng": -73.9566
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?w=800",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"
+    ],
+    "features": ["Historic Details", "Private Garden", "Original Moldings", "Updated Kitchen", "Wine Cellar", "Roof Deck"],
+    "ownerId": "owner-005",
+    "tenantId": "tenant-002",
+    "createdAt": "2024-02-28T13:20:00Z",
+    "updatedAt": "2024-11-17T11:55:00Z",
+    "leaseEndDate": "2025-12-31T23:59:59Z"
+  }
+]
